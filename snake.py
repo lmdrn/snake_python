@@ -57,13 +57,13 @@ def draw_food(food_position):
     pygame.draw.rect(screen, red, (food_position[0], food_position[1], size, size))
 
 def show_score(score):
-    font = pygame.font.SysFont("Arial", 22)
+    font = pygame.font.SysFont("consolas", 22)
     value = font.render("Score: " + str(score), True, black)
     screen.blit(value, [10, 10])
 
 def game_fail(score):
-    font = pygame.font.SysFont("Arial", 26)
-    font_big = pygame.font.SysFont("Arial", 40, bold=True)
+    font = pygame.font.SysFont("trebuchetms", 26)
+    font_big = pygame.font.SysFont("trebuchetms", 40, bold=True)
     over_surf = font.render("GAME OVER", True, red)
     score_surf = font_big.render(f"Score final : {score}", True, black)
     retry_surf = font.render("Appuie sur R pour rejouer", True, black)
